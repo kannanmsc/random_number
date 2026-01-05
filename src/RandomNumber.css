@@ -1,0 +1,21 @@
+.random-box {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.msg {
+  color: gray;
+  font-size: 16px;
+}
